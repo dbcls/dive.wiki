@@ -1,4 +1,4 @@
-## DIVE1 - ネタ出し会
+## DIVE1 - 第1回データ統合ビジュアル探索研究会
 
 Data Integration Visual Exploration (DIVE) #1
 
@@ -13,7 +13,7 @@ Data Integration Visual Exploration (DIVE) #1
 
 ## 参加者
 
-* DBCLS: 片山・守屋・佐久間・藤原
+* DBCLS: 片山・藤原・守屋・佐久間
 * 京大: 鎌田
 * NCGM: 河合
 * NCNP: 土肥
