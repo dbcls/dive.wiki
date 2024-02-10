@@ -5,4 +5,6 @@ Welcome to the DIVE wiki!
 
 ## Meetings
 
-* [[DIVE1]] 2024-02-09 @ DMM.make AKIBA, Akihabara, Tokyo, Japan
+* [[DIVE1]] 2024-02-09 17:00-21:00 @ DMM.make AKIBA (Judge room), Akihabara, Tokyo, Japan
+* [[DIVE1.1]] 2024-02-15 19:00-23:00 @ DMM.make AKIBA (MR1), Akihabara, Tokyo, Japan + Zoom
+* [[DIVE1.2]] 2024-02-21 19:00-23:00 @ DMM.make AKIBA (Judge room), Akihabara, Tokyo, Japan + Zoom
