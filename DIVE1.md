@@ -17,7 +17,7 @@ Data Integration Visual Exploration (DIVE) #1
 * 京大: 鎌田
 * NCGM: 河合
 * NCNP: 土肥
-* ケンブリッジ大: ゴス
+* ケンブリッジ大: Gos
 * 早稲田大: 永積
 * fuku: 山田
 * PENQE: 永野
