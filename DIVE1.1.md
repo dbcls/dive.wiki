@@ -17,8 +17,5 @@ Data Integration Visual Exploration (DIVE) #1.1
 ## 参加者
 
 * DBCLS: 片山・藤原・守屋
-* 早稲田大: 永積
-* fuku: 山田
 * PENQE: 永野
 * Swallow: 浅野
-* 高橋
