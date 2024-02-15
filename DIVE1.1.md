@@ -3,7 +3,7 @@
 Data Integration Visual Exploration (DIVE) #1.1
 
 * 日程：DIVE1.1 - ブレストまとめ、買い物リスト作成会  2024/2/15(木) 19:00-23:00
-* 場所：DMM.make AKIBA（秋葉原）
+* 場所：DMM.make AKIBA（秋葉原）MR1
 * 参加費：なし
 
 ### 検討内容
