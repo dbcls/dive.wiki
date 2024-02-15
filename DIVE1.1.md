@@ -12,6 +12,8 @@ Data Integration Visual Exploration (DIVE) #1.1
 * スライド [進捗報告・ラップアップ](https://docs.google.com/presentation/d/1M8zL9siDBywpZgnuTMi6f4xphhn75iPzYLdBl5jzo7U/edit?usp=sharing)
 * 買い物リスト [買い物リスト2024](https://docs.google.com/spreadsheets/d/1QCYJaHCm1t54tgj2GktGNoVqga5HUtEdmHojrnMpHn8/edit?usp=sharing)
 
+* Zoom [Zoom](https://us02web.zoom.us/j/9130272254?pwd=Z3l4bTZJZWNSWXpQWDlvVkNocWpBUT09)
+
 ## 参加者
 
 * DBCLS: 片山・藤原・守屋
