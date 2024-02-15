@@ -7,4 +7,4 @@ Welcome to the DIVE wiki!
 
 * [[DIVE1]] 2024-02-09 17:00-21:00 @ DMM.make AKIBA (Judge room), Akihabara, Tokyo, Japan
 * [[DIVE1.1]] 2024-02-15 19:00-23:00 @ DMM.make AKIBA (MR1), Akihabara, Tokyo, Japan + [Zoom](https://us02web.zoom.us/j/9130272254?pwd=Z3l4bTZJZWNSWXpQWDlvVkNocWpBUT09)
-* [[DIVE1.2]] 2024-02-21 19:00-23:00 @ DMM.make AKIBA (Judge room), Akihabara, Tokyo, Japan + [Zoom](https://us02web.zoom.us/j/9130272254?pwd=Z3l4bTZJZWNSWXpQWDlvVkNocWpBUT09)
+* [[DIVE1.2]] 2024-0x-xx 19:00-23:00 @ DMM.make AKIBA (Judge room), Akihabara, Tokyo, Japan + [Zoom](https://us02web.zoom.us/j/9130272254?pwd=Z3l4bTZJZWNSWXpQWDlvVkNocWpBUT09)
