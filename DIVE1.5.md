@@ -1,4 +1,4 @@
-## DIVE1.5 - 第1.4回データ統合ビジュアル探索研究会
+## DIVE1.5 - 第1.5回データ統合ビジュアル探索研究会
 
 Data Integration Visual Exploration (DIVE) #1.5
 
