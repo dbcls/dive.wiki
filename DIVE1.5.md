@@ -1,8 +1,8 @@
-## DIVE1.4 - 第1.4回データ統合ビジュアル探索研究会
+## DIVE1.5 - 第1.4回データ統合ビジュアル探索研究会
 
-Data Integration Visual Exploration (DIVE) #1.4
+Data Integration Visual Exploration (DIVE) #1.5
 
-* 日程：DIVE1.4 - 2024/6/20(木) 18:00-22:00
+* 日程：DIVE1.5 - 2024/7/11(木) 18:00-22:00
 * 場所：PENQE（台東区小島2-14-5 毛利ビル502）
 * 参加費：なし
 
@@ -16,6 +16,6 @@ Data Integration Visual Exploration (DIVE) #1.4
 
 ## 参加者
 
-* DBCLS: 片山・藤原・守屋
-* PENQE: 永野
+* DBCLS: 藤原・守屋
+* PENQE: 永野・リュカ
 * 高橋 
