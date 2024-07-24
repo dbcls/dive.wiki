@@ -9,7 +9,7 @@ Data Integration Visual Exploration (DIVE) #1.6
 ### 検討内容
 
 * 共有フォルダ [Google drive](https://drive.google.com/drive/folders/1YsB1GsC5AJkuK7D3mFWA8KBfdCniVI3G?usp=sharing)
-* スライド [進捗報告・ラップアップ](https://docs.google.com/presentation/d/1TXCzi0mkOI0REm-WfGAtnduNRPyZjU6O1uOZieSE6cU/edit#slide=id.g2e7149b25af_0_11)
+* スライド [進捗報告・ラップアップ](https://docs.google.com/presentation/d/138k8wFVuvQrwh9J056wMRLLT9eHVQRGGiFmnm2cJmz0/edit?usp=share_link)
 * 買い物リスト [買い物リスト2024](https://docs.google.com/spreadsheets/d/1QCYJaHCm1t54tgj2GktGNoVqga5HUtEdmHojrnMpHn8/edit?usp=sharing)
 
 * Zoom [Zoom](https://us02web.zoom.us/j/9130272254?pwd=Z3l4bTZJZWNSWXpQWDlvVkNocWpBUT09)
