@@ -12,3 +12,4 @@ Welcome to the DIVE wiki!
 * [[DIVE1.4]] 2024-06-20 18:00-22:00 @ PENQE, Okachimachi, Tokyo, Japan + [Zoom](https://us02web.zoom.us/j/9130272254?pwd=Z3l4bTZJZWNSWXpQWDlvVkNocWpBUT09)
 * [[DIVE1.5]] 2024-07-11 18:00-22:00 @ PENQE, Okachimachi, Tokyo, Japan + [Zoom](https://us02web.zoom.us/j/9130272254?pwd=Z3l4bTZJZWNSWXpQWDlvVkNocWpBUT09)
 * [[DIVE1.6]] 2024-07-24 18:00-22:00 @ PENQE, Okachimachi, Tokyo, Japan + [Zoom](https://us02web.zoom.us/j/9130272254?pwd=Z3l4bTZJZWNSWXpQWDlvVkNocWpBUT09)
+* [[DIVE1.6]] 2024-08-8 17:00-22:00 @ TIB, Yūrakuchō, Tokyo, Japan + [Zoom](https://us02web.zoom.us/j/9130272254?pwd=Z3l4bTZJZWNSWXpQWDlvVkNocWpBUT09)
