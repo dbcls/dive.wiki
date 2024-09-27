@@ -15,3 +15,4 @@ Welcome to the DIVE wiki!
 * DIVE demo 2024-07-31 17:00 @ DBCLS Kashiwa
 * [[DIVE1.7]] 2024-08-8 17:00-22:00 @ TIB, Yūrakuchō, Tokyo, Japan + [Zoom](https://us02web.zoom.us/j/9130272254?pwd=Z3l4bTZJZWNSWXpQWDlvVkNocWpBUT09)
 * DIVE rehearsal 2024-09-27 10:00-16:00 @ DBCLS Kashiwa
+* [[DIVE105]] 2024-10-05 @ Shinagawa
